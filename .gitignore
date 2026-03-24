@@ -34,6 +34,10 @@
 .DS_Store
 Thumbs.db
 
+# Never commit keys (if copied into project by mistake)
+Desktop
+Desktop.pub
+
 # Gradle (Android)
 *.apk
 *.aab
